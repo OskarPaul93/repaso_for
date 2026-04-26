@@ -28,7 +28,7 @@ function mostrar (opcion){
             break;
 
         case 8:
-            mostrarMensaje5();
+            imprimirTabla3();
             break;
 
         default:
@@ -73,5 +73,11 @@ function mostrarMensaje3 (){
 function mostrarMensaje4 (){
     for (let i =8; i > 5; i--){
         console.log ("mensaje restringido");
+    }
+}
+
+function imprimirTabla3(){
+    for (let i=1; i<=10; i++){
+        console.log("3 x " + i + " = " + (3*i));
     }
 }
